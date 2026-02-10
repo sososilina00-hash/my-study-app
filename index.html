@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>My Ultimate Study App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📘 Study Space</h1>
+    <button onclick="toggleDarkMode()" id="darkModeBtn">🌙</button>
+  </header>
+
+  <main id="content"></main>
+
+  <nav>
+    <button onclick="showPage('home')">🏠</button>
+    <button onclick="showPage('courses')">📚</button>
+    <button onclick="showPage('notes')">📝</button>
+    <button onclick="showPage('focus')">⏱️</button>
+    <button onclick="showPage('stats')">📊</button>
+  </nav>
+
+  <script src="app.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
